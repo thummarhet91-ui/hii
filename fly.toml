@@ -1,0 +1,8 @@
+app = "fly-daeg-w"
+
+[env]
+  DB_PATH = "/data/movies.db"
+
+[[mounts]]
+  source = "movies_data"
+  destination = "/data"
